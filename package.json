@@ -1,0 +1,8 @@
+{
+  "name": "firman-foot",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "firman-food",
+  "private": true,
+  "license": "MIT"
+}
